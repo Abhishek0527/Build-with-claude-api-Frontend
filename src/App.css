@@ -1,0 +1,24 @@
+table {
+  width: 100%; /* Table takes full width of its container */
+  border-collapse: collapse; /* Collapses borders into a single line */
+  margin: 20px 0; /* Adds space above and below the table */
+}
+
+th, td {
+  border: 1px solid #ddd; /* Light gray border for cells */
+  padding: 8px; /* Space between cell content and border */
+  text-align: left; /* Aligns text to the left within cells */
+}
+
+th {
+  background-color: #f2f2f2; /* Light gray background for table headers */
+  color: #333; /* Darker text color for headers */
+}
+
+tr:nth-child(even) {
+  background-color: #f9f9f9; /* Alternating row background for zebra stripes */
+}
+
+tr:hover {
+  background-color: #e0e0e0; /* Background color on row hover */
+}
